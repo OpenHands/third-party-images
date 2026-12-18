@@ -33,6 +33,7 @@ Images publish to `ghcr.io/openhands/third-party-images/<name>:<tag>`. Each imag
 | `redis:7.4.12-debian-12-oh2` | `bitnamilegacy/redis:7.4.3-debian-12-r0` | Same as `7.4.12-debian-12-oh1`, rebuilt for Debian updates |
 | `postgresql:16.15.0-debian-12-oh3` | `bitnamilegacy/postgresql:16.4.0-debian-12-r28` | Same as `16.15.0-debian-12-oh2`, rebuilt for Debian updates |
 | `keycloak:26.8.2-debian-12-oh3` | `bitnamilegacy/keycloak:26.3.0-debian-12-r0` | Same as `26.8.2-debian-12-oh2`, rebuilt for Debian updates |
+| `keycloak:26.8.3-debian-12-oh1` | `bitnamilegacy/keycloak:26.3.0-debian-12-r0` | As `26.8.2-debian-12-oh3` with upstream Keycloak 26.8.3 (security fixes, including CVE-2026-127227) |
 
 ## Building
 
